@@ -1,0 +1,26 @@
+<mujoco model="tan_cup">
+  <!-- exported from openyam-sim-v23b:gripper-20261209 (eval defaults); body frame = MuJoCo body frame of the eval -->
+  <compiler angle="radian" meshdir="meshes" inertiafromgeom="false"/>
+  <option timestep="0.002" gravity="0 0 -9.81" impratio="10" cone="elliptic" noslip_iterations="0" integrator="implicitfast"/>
+  <asset>
+  </asset>
+  <worldbody>
+    <body name="tan_cup" pos="0 0 0.001" quat="1 0 0 0">
+      <freejoint name="tan_cup_free"/>
+      <inertial pos="-9.85638339e-19 7.39228754e-19 0.0337545455" quat="1 0 0 0" mass="0.055" diaginertia="7.91932841e-05 7.91932841e-05 4.79981611e-05"/>
+      <geom name="tan_cup_base" type="cylinder" size="0.0285 0.0025" pos="0 0 0.0025" quat="1 0 0 0" friction="1.2 0.08 0.015" condim="6" priority="0" solref="0.004 1" solimp="0.95 0.99 0.001 0.5 2" solmix="1" margin="0" gap="0" contype="1" conaffinity="1" group="0" rgba="0.5 0.5 0.5 1"/>
+      <geom name="tan_cup_rim_0" type="box" size="0.0015 0.0102 0.0475" pos="0.0328 0 0.05025" quat="0.998720093 0 0.0505784104 0" friction="2 0.2 0.04" condim="6" priority="0" solref="0.004 1" solimp="0.95 0.99 0.001 0.5 2" solmix="1" margin="0" gap="0" contype="1" conaffinity="1" group="0" rgba="0.5 0.5 0.5 1"/>
+      <geom name="tan_cup_rim_1" type="box" size="0.0015 0.0102 0.0475" pos="0.0284056332 0.0164 0.05025" quat="0.964689531 -0.0130906559 0.0488549929 0.258487781" friction="2 0.2 0.04" condim="6" priority="0" solref="0.004 1" solimp="0.95 0.99 0.001 0.5 2" solmix="1" margin="0" gap="0" contype="1" conaffinity="1" group="0" rgba="0.5 0.5 0.5 1"/>
+      <geom name="tan_cup_rim_2" type="box" size="0.0015 0.0102 0.0475" pos="0.0164 0.0284056332 0.05025" quat="0.864916972 -0.0252892052 0.0438021883 0.499360047" friction="2 0.2 0.04" condim="6" priority="0" solref="0.004 1" solimp="0.95 0.99 0.001 0.5 2" solmix="1" margin="0" gap="0" contype="1" conaffinity="1" group="0" rgba="0.5 0.5 0.5 1"/>
+      <geom name="tan_cup_rim_3" type="box" size="0.0015 0.0102 0.0475" pos="2.00842075e-18 0.0328 0.05025" quat="0.70620175 -0.035764337 0.035764337 0.70620175" friction="2 0.2 0.04" condim="6" priority="0" solref="0.004 1" solimp="0.95 0.99 0.001 0.5 2" solmix="1" margin="0" gap="0" contype="1" conaffinity="1" group="0" rgba="0.5 0.5 0.5 1"/>
+      <geom name="tan_cup_rim_4" type="box" size="0.0015 0.0102 0.0475" pos="-0.0164 0.0284056332 0.05025" quat="0.499360047 -0.0438021883 0.0252892052 0.864916972" friction="2 0.2 0.04" condim="6" priority="0" solref="0.004 1" solimp="0.95 0.99 0.001 0.5 2" solmix="1" margin="0" gap="0" contype="1" conaffinity="1" group="0" rgba="0.5 0.5 0.5 1"/>
+      <geom name="tan_cup_rim_5" type="box" size="0.0015 0.0102 0.0475" pos="-0.0284056332 0.0164 0.05025" quat="0.258487781 -0.0488549929 0.0130906559 0.964689531" friction="2 0.2 0.04" condim="6" priority="0" solref="0.004 1" solimp="0.95 0.99 0.001 0.5 2" solmix="1" margin="0" gap="0" contype="1" conaffinity="1" group="0" rgba="0.5 0.5 0.5 1"/>
+      <geom name="tan_cup_rim_6" type="box" size="0.0015 0.0102 0.0475" pos="-0.0328 4.0168415e-18 0.05025" quat="6.11539683e-17 -0.0505784104 3.09703442e-18 0.998720093" friction="2 0.2 0.04" condim="6" priority="0" solref="0.004 1" solimp="0.95 0.99 0.001 0.5 2" solmix="1" margin="0" gap="0" contype="1" conaffinity="1" group="0" rgba="0.5 0.5 0.5 1"/>
+      <geom name="tan_cup_rim_7" type="box" size="0.0015 0.0102 0.0475" pos="-0.0284056332 -0.0164 0.05025" quat="-0.258487781 -0.0488549929 -0.0130906559 0.964689531" friction="2 0.2 0.04" condim="6" priority="0" solref="0.004 1" solimp="0.95 0.99 0.001 0.5 2" solmix="1" margin="0" gap="0" contype="1" conaffinity="1" group="0" rgba="0.5 0.5 0.5 1"/>
+      <geom name="tan_cup_rim_8" type="box" size="0.0015 0.0102 0.0475" pos="-0.0164 -0.0284056332 0.05025" quat="-0.499360047 -0.0438021883 -0.0252892052 0.864916972" friction="2 0.2 0.04" condim="6" priority="0" solref="0.004 1" solimp="0.95 0.99 0.001 0.5 2" solmix="1" margin="0" gap="0" contype="1" conaffinity="1" group="0" rgba="0.5 0.5 0.5 1"/>
+      <geom name="tan_cup_rim_9" type="box" size="0.0015 0.0102 0.0475" pos="-6.02526225e-18 -0.0328 0.05025" quat="-0.70620175 -0.035764337 -0.035764337 0.70620175" friction="2 0.2 0.04" condim="6" priority="0" solref="0.004 1" solimp="0.95 0.99 0.001 0.5 2" solmix="1" margin="0" gap="0" contype="1" conaffinity="1" group="0" rgba="0.5 0.5 0.5 1"/>
+      <geom name="tan_cup_rim_10" type="box" size="0.0015 0.0102 0.0475" pos="0.0164 -0.0284056332 0.05025" quat="-0.864916972 -0.0252892052 -0.0438021883 0.499360047" friction="2 0.2 0.04" condim="6" priority="0" solref="0.004 1" solimp="0.95 0.99 0.001 0.5 2" solmix="1" margin="0" gap="0" contype="1" conaffinity="1" group="0" rgba="0.5 0.5 0.5 1"/>
+      <geom name="tan_cup_rim_11" type="box" size="0.0015 0.0102 0.0475" pos="0.0284056332 -0.0164 0.05025" quat="-0.964689531 -0.0130906559 -0.0488549929 0.258487781" friction="2 0.2 0.04" condim="6" priority="0" solref="0.004 1" solimp="0.95 0.99 0.001 0.5 2" solmix="1" margin="0" gap="0" contype="1" conaffinity="1" group="0" rgba="0.5 0.5 0.5 1"/>
+    </body>
+  </worldbody>
+</mujoco>

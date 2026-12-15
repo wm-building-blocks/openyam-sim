@@ -1,0 +1,26 @@
+<mujoco model="peach_bowl">
+  <!-- exported from openyam-sim-v23b:gripper-20261209 (eval defaults); body frame = MuJoCo body frame of the eval -->
+  <compiler angle="radian" meshdir="meshes" inertiafromgeom="false"/>
+  <option timestep="0.002" gravity="0 0 -9.81" impratio="10" cone="elliptic" noslip_iterations="0" integrator="implicitfast"/>
+  <asset>
+  </asset>
+  <worldbody>
+    <body name="peach_bowl" pos="0 0 0.001" quat="1 0 0 0">
+      <freejoint name="peach_bowl_free"/>
+      <inertial pos="-1.48520846e-18 1.48520846e-18 0.0197534247" quat="0.5 0.5 -0.5 0.5" mass="0.073" diaginertia="0.000155905184 0.000101976643 0.000101976643"/>
+      <geom name="peach_bowl_base" type="cylinder" size="0.041 0.002" pos="0 0 0.002" quat="1 0 0 0" friction="1.2 0.08 0.015" condim="6" priority="0" solref="0.005 1" solimp="0.95 0.99 0.001 0.5 2" solmix="1" margin="0" gap="0" contype="1" conaffinity="1" group="0" rgba="0.5 0.5 0.5 1"/>
+      <geom name="peach_bowl_rim_0" type="box" size="0.0018 0.015 0.029" pos="0.052 0 0.029" quat="0.986004642 0 0.166717861 0" friction="2 0.2 0.04" condim="6" priority="0" solref="0.004 1" solimp="0.95 0.99 0.001 0.5 2" solmix="1" margin="0" gap="0" contype="1" conaffinity="1" group="0" rgba="0.5 0.5 0.5 1"/>
+      <geom name="peach_bowl_rim_1" type="box" size="0.0018 0.015 0.029" pos="0.045033321 0.026 0.029" quat="0.952407349 -0.0431497576 0.161037088 0.25519678" friction="2 0.2 0.04" condim="6" priority="0" solref="0.004 1" solimp="0.95 0.99 0.001 0.5 2" solmix="1" margin="0" gap="0" contype="1" conaffinity="1" group="0" rgba="0.5 0.5 0.5 1"/>
+      <geom name="peach_bowl_rim_2" type="box" size="0.0018 0.015 0.029" pos="0.026 0.045033321 0.029" quat="0.853905069 -0.0833589305 0.144381903 0.493002321" friction="2 0.2 0.04" condim="6" priority="0" solref="0.004 1" solimp="0.95 0.99 0.001 0.5 2" solmix="1" margin="0" gap="0" contype="1" conaffinity="1" group="0" rgba="0.5 0.5 0.5 1"/>
+      <geom name="peach_bowl_rim_3" type="box" size="0.0018 0.015 0.029" pos="3.18408168e-18 0.052 0.029" quat="0.697210569 -0.11788733 0.11788733 0.697210569" friction="2 0.2 0.04" condim="6" priority="0" solref="0.004 1" solimp="0.95 0.99 0.001 0.5 2" solmix="1" margin="0" gap="0" contype="1" conaffinity="1" group="0" rgba="0.5 0.5 0.5 1"/>
+      <geom name="peach_bowl_rim_4" type="box" size="0.0018 0.015 0.029" pos="-0.026 0.045033321 0.029" quat="0.493002321 -0.144381903 0.0833589305 0.853905069" friction="2 0.2 0.04" condim="6" priority="0" solref="0.004 1" solimp="0.95 0.99 0.001 0.5 2" solmix="1" margin="0" gap="0" contype="1" conaffinity="1" group="0" rgba="0.5 0.5 0.5 1"/>
+      <geom name="peach_bowl_rim_5" type="box" size="0.0018 0.015 0.029" pos="-0.045033321 0.026 0.029" quat="0.25519678 -0.161037088 0.0431497576 0.952407349" friction="2 0.2 0.04" condim="6" priority="0" solref="0.004 1" solimp="0.95 0.99 0.001 0.5 2" solmix="1" margin="0" gap="0" contype="1" conaffinity="1" group="0" rgba="0.5 0.5 0.5 1"/>
+      <geom name="peach_bowl_rim_6" type="box" size="0.0018 0.015 0.029" pos="-0.052 6.36816336e-18 0.029" quat="6.03753715e-17 -0.166717861 1.02085247e-17 0.986004642" friction="2 0.2 0.04" condim="6" priority="0" solref="0.004 1" solimp="0.95 0.99 0.001 0.5 2" solmix="1" margin="0" gap="0" contype="1" conaffinity="1" group="0" rgba="0.5 0.5 0.5 1"/>
+      <geom name="peach_bowl_rim_7" type="box" size="0.0018 0.015 0.029" pos="-0.045033321 -0.026 0.029" quat="-0.25519678 -0.161037088 -0.0431497576 0.952407349" friction="2 0.2 0.04" condim="6" priority="0" solref="0.004 1" solimp="0.95 0.99 0.001 0.5 2" solmix="1" margin="0" gap="0" contype="1" conaffinity="1" group="0" rgba="0.5 0.5 0.5 1"/>
+      <geom name="peach_bowl_rim_8" type="box" size="0.0018 0.015 0.029" pos="-0.026 -0.045033321 0.029" quat="-0.493002321 -0.144381903 -0.0833589305 0.853905069" friction="2 0.2 0.04" condim="6" priority="0" solref="0.004 1" solimp="0.95 0.99 0.001 0.5 2" solmix="1" margin="0" gap="0" contype="1" conaffinity="1" group="0" rgba="0.5 0.5 0.5 1"/>
+      <geom name="peach_bowl_rim_9" type="box" size="0.0018 0.015 0.029" pos="-9.55224503e-18 -0.052 0.029" quat="-0.697210569 -0.11788733 -0.11788733 0.697210569" friction="2 0.2 0.04" condim="6" priority="0" solref="0.004 1" solimp="0.95 0.99 0.001 0.5 2" solmix="1" margin="0" gap="0" contype="1" conaffinity="1" group="0" rgba="0.5 0.5 0.5 1"/>
+      <geom name="peach_bowl_rim_10" type="box" size="0.0018 0.015 0.029" pos="0.026 -0.045033321 0.029" quat="-0.853905069 -0.0833589305 -0.144381903 0.493002321" friction="2 0.2 0.04" condim="6" priority="0" solref="0.004 1" solimp="0.95 0.99 0.001 0.5 2" solmix="1" margin="0" gap="0" contype="1" conaffinity="1" group="0" rgba="0.5 0.5 0.5 1"/>
+      <geom name="peach_bowl_rim_11" type="box" size="0.0018 0.015 0.029" pos="0.045033321 -0.026 0.029" quat="-0.952407349 -0.0431497576 -0.161037088 0.25519678" friction="2 0.2 0.04" condim="6" priority="0" solref="0.004 1" solimp="0.95 0.99 0.001 0.5 2" solmix="1" margin="0" gap="0" contype="1" conaffinity="1" group="0" rgba="0.5 0.5 0.5 1"/>
+    </body>
+  </worldbody>
+</mujoco>

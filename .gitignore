@@ -1,0 +1,8 @@
+out/
+__pycache__/
+*.pyc
+.DS_Store
+._*
+openyam_mujoco/.venv/
+openyam_mujoco/ckpt_eval/
+*.tar.gz

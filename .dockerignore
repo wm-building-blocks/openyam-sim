@@ -1,0 +1,12 @@
+.git/
+objects/
+scenes/
+docs/
+out/
+*.tar.gz
+**/__pycache__/
+**/*.pyc
+**/._*
+**/.DS_Store
+openyam_mujoco/ckpt_eval/
+openyam_mujoco/.venv/

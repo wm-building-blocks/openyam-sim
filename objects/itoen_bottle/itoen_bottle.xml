@@ -1,0 +1,24 @@
+<mujoco model="itoen_bottle">
+  <!-- exported from openyam-sim-v23b:gripper-20261209 (eval defaults); body frame = MuJoCo body frame of the eval -->
+  <compiler angle="radian" meshdir="meshes" inertiafromgeom="false"/>
+  <option timestep="0.002" gravity="0 0 -9.81" impratio="10" cone="elliptic" noslip_iterations="0" integrator="implicitfast"/>
+  <asset>
+  </asset>
+  <worldbody>
+    <body name="itoen_bottle" pos="0 0 0.001" quat="1 0 0 0">
+      <freejoint name="itoen_bottle_free"/>
+      <inertial pos="0 0 0.079" quat="1 0 0 0" mass="0.16" diaginertia="0.000390507083 0.000390507083 7.30675e-05"/>
+      <geom name="itoen_bottle_col_body" type="cylinder" size="0.0315 0.068" pos="0 0 0.068" quat="1 0 0 0" friction="1.8 0.18 0.03" condim="6" priority="0" solref="0.004 1" solimp="0.95 0.99 0.001 0.5 2" solmix="1" margin="0" gap="0" contype="1" conaffinity="1" group="0" rgba="0.5 0.5 0.5 1"/>
+      <geom name="itoen_bottle_col_shoulder" type="cylinder" size="0.019 0.02" pos="0 0 0.156" quat="1 0 0 0" friction="1.8 0.18 0.03" condim="6" priority="0" solref="0.004 1" solimp="0.95 0.99 0.001 0.5 2" solmix="1" margin="0" gap="0" contype="1" conaffinity="1" group="0" rgba="0.5 0.5 0.5 1"/>
+      <body name="itoen_bottle_cap" pos="0 0 0.178" quat="1 0 0 0">
+        <joint name="itoen_bottle_cap_spin" type="hinge" axis="0 0 1" pos="0 0 0" damping="0.008" frictionloss="0.02" armature="0.0001"/>
+        <joint name="itoen_bottle_cap_lift" type="slide" axis="0 0 1" pos="0 0 0" damping="0.12" frictionloss="1.2" armature="0.0001" range="0 0.018" limited="true"/>
+        <inertial pos="0 0 0.01" quat="1 0 0 0" mass="0.012" diaginertia="1.14892e-06 1.14892e-06 1.49784e-06"/>
+        <geom name="itoen_bottle_cap_col" type="cylinder" size="0.0158 0.01" pos="0 0 0.01" quat="1 0 0 0" friction="1.8 0.18 0.03" condim="6" priority="0" solref="0.004 1" solimp="0.95 0.99 0.001 0.5 2" solmix="1" margin="0" gap="0" contype="1" conaffinity="1" group="0" rgba="0.5 0.5 0.5 1"/>
+      </body>
+    </body>
+  </worldbody>
+  <contact>
+    <exclude body1="itoen_bottle" body2="itoen_bottle_cap"/>
+  </contact>
+</mujoco>

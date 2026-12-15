@@ -1,0 +1,16 @@
+<mujoco model="coke_can_1">
+  <!-- exported from openyam-sim-v23b:gripper-20261209 (eval defaults); body frame = MuJoCo body frame of the eval -->
+  <compiler angle="radian" meshdir="meshes" inertiafromgeom="false"/>
+  <option timestep="0.002" gravity="0 0 -9.81" impratio="10" cone="elliptic" noslip_iterations="0" integrator="implicitfast"/>
+  <asset>
+    <mesh name="coke_can_1_vishull_col_mesh" file="coke_can_1_vishull_col.obj"/>
+  </asset>
+  <worldbody>
+    <body name="coke_can_1" pos="0 0 0.001" quat="1 0 0 0">
+      <freejoint name="coke_can_1_free"/>
+      <inertial pos="0 0 0.0576" quat="1 0 0 0" mass="0.39" diaginertia="0.000533029575 0.000533029575 0.00020344155"/>
+      <geom name="coke_can_1_col" type="cylinder" size="0.0323 0.0576" pos="0 0 0.0576" quat="1 0 0 0" friction="0.5 0.002 0.0005" condim="4" priority="1" solref="0.004 1" solimp="0.95 0.99 0.001 0.5 2" solmix="1" margin="0" gap="0" contype="0" conaffinity="0" group="5" rgba="0.5 0.5 0.5 1"/>
+      <geom name="coke_can_1_vishull_col" type="mesh" mesh="coke_can_1_vishull_col_mesh" friction="0.5 0.002 0.0005" condim="4" priority="1" solref="0.004 1" solimp="0.95 0.99 0.001 0.5 2" solmix="1" margin="0" gap="0" contype="1" conaffinity="1" group="3" rgba="0.899999976 0.200000003 0.200000003 0.5"/>
+    </body>
+  </worldbody>
+</mujoco>

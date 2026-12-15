@@ -1,0 +1,25 @@
+<mujoco model="white_mouse">
+  <!-- exported from openyam-sim-v23b:gripper-20261209 (eval defaults); body frame = MuJoCo body frame of the eval -->
+  <compiler angle="radian" meshdir="meshes" inertiafromgeom="false"/>
+  <option timestep="0.002" gravity="0 0 -9.81" impratio="10" cone="elliptic" noslip_iterations="0" integrator="implicitfast"/>
+  <asset>
+    <mesh name="white_mouse_col_v2_0_mesh" file="white_mouse_col_v2_0.obj"/>
+    <mesh name="white_mouse_col_v2_1_mesh" file="white_mouse_col_v2_1.obj"/>
+    <mesh name="white_mouse_col_v2_2_mesh" file="white_mouse_col_v2_2.obj"/>
+    <mesh name="white_mouse_col_v2_3_mesh" file="white_mouse_col_v2_3.obj"/>
+    <mesh name="white_mouse_col_v2_4_mesh" file="white_mouse_col_v2_4.obj"/>
+    <mesh name="white_mouse_col_v2_5_mesh" file="white_mouse_col_v2_5.obj"/>
+  </asset>
+  <worldbody>
+    <body name="white_mouse" pos="0 0 0.001" quat="1 0 0 0">
+      <freejoint name="white_mouse_free"/>
+      <inertial pos="-0.000683402966 4.54637283e-05 0.0162940895" quat="-0.000756404889 0.719543098 -0.000110786688 0.694447367" mass="0.0750024751" diaginertia="9.14424479e-05 7.86876949e-05 2.67669906e-05"/>
+      <geom name="white_mouse_col_v2_0" type="mesh" mesh="white_mouse_col_v2_0_mesh" friction="2 0.2 0.04" condim="6" priority="0" solref="0.004 1" solimp="0.95 0.99 0.001 0.5 2" solmix="1" margin="0" gap="0" contype="1" conaffinity="1" group="0" rgba="0.5 0.5 0.5 1"/>
+      <geom name="white_mouse_col_v2_1" type="mesh" mesh="white_mouse_col_v2_1_mesh" friction="2 0.2 0.04" condim="6" priority="0" solref="0.004 1" solimp="0.95 0.99 0.001 0.5 2" solmix="1" margin="0" gap="0" contype="1" conaffinity="1" group="0" rgba="0.5 0.5 0.5 1"/>
+      <geom name="white_mouse_col_v2_2" type="mesh" mesh="white_mouse_col_v2_2_mesh" friction="2 0.2 0.04" condim="6" priority="0" solref="0.004 1" solimp="0.95 0.99 0.001 0.5 2" solmix="1" margin="0" gap="0" contype="1" conaffinity="1" group="0" rgba="0.5 0.5 0.5 1"/>
+      <geom name="white_mouse_col_v2_3" type="mesh" mesh="white_mouse_col_v2_3_mesh" friction="2 0.2 0.04" condim="6" priority="0" solref="0.004 1" solimp="0.95 0.99 0.001 0.5 2" solmix="1" margin="0" gap="0" contype="1" conaffinity="1" group="0" rgba="0.5 0.5 0.5 1"/>
+      <geom name="white_mouse_col_v2_4" type="mesh" mesh="white_mouse_col_v2_4_mesh" friction="2 0.2 0.04" condim="6" priority="0" solref="0.004 1" solimp="0.95 0.99 0.001 0.5 2" solmix="1" margin="0" gap="0" contype="1" conaffinity="1" group="0" rgba="0.5 0.5 0.5 1"/>
+      <geom name="white_mouse_col_v2_5" type="mesh" mesh="white_mouse_col_v2_5_mesh" friction="2 0.2 0.04" condim="6" priority="0" solref="0.004 1" solimp="0.95 0.99 0.001 0.5 2" solmix="1" margin="0" gap="0" contype="1" conaffinity="1" group="0" rgba="0.5 0.5 0.5 1"/>
+    </body>
+  </worldbody>
+</mujoco>

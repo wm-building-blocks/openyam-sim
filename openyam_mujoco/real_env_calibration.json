@@ -1,0 +1,422 @@
+{
+  "cam_chest": {
+    "pos": [
+      0.03206,
+      -0.00287,
+      0.55856
+    ],
+    "quat_wxyz_mj": [
+      -0.636393,
+      -0.297498,
+      0.277392,
+      0.655402
+    ],
+    "rpy_opt_deg": [
+      2.07,
+      42.003,
+      -0.862
+    ],
+    "half_base_y_m": 0.17785,
+    "fovy_deg": 65.8816,
+    "fx": 553.9726924274001,
+    "fy": 555.6069819942913,
+    "cx": 625.6653836412897,
+    "cy": 360.1569270694811,
+    "dist": [
+      0.07821997295151467,
+      -0.08456063183543319,
+      -0.0012471382698322029,
+      -0.003417347598705975,
+      0.031255186803986285
+    ],
+    "intrinsics_hypothesis": "cropped_800_to_720",
+    "multiheight_aerial_loss_640p": 42.023,
+    "multiheight_probe_loss_640p": 24.528,
+    "hover1_tip_err_px": 0.07,
+    "desk_back_edge_x_m": 1.288,
+    "T_w2c_opt": [
+      [
+        -0.01299677870377216,
+        -0.999234426731449,
+        -0.03690046311359176,
+        0.018155281063071616
+      ],
+      [
+        -0.6691399378962894,
+        0.03611399008293057,
+        -0.7422583938443809,
+        0.43615257709523964
+      ],
+      [
+        0.7430227636186358,
+        0.015044605510360326,
+        -0.6690970277841343,
+        0.3499554882250954
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  "cam_wrist_l": {
+    "fx": 561.6851728161664,
+    "fy": 560.63243493753,
+    "cx": 643.9619769896776,
+    "cy": 395.3978437325938,
+    "dist": [
+      0.12385356060353805,
+      -0.129534451954441,
+      -0.00224110296581169,
+      -0.0007737541434344148,
+      0.04073681899483878
+    ],
+    "pos": [
+      0.00714,
+      0.08823,
+      0.05892
+    ],
+    "quat_xyzw": [
+      -0.018891,
+      -0.409372,
+      0.912166,
+      0.00341
+    ],
+    "fovy_deg": 65.4116
+  },
+  "cam_wrist_r": {
+    "fx": 545.5665877447794,
+    "fy": 547.5371688870774,
+    "cx": 641.393376491591,
+    "cy": 363.2045158454435,
+    "dist": [
+      0.08907514631373387,
+      -0.10264671173536666,
+      -0.002313133450886306,
+      -0.001930451692934019,
+      0.038142251409207864
+    ],
+    "pos": [
+      0.00305,
+      0.08331,
+      0.06578
+    ],
+    "quat_xyzw": [
+      0.014291,
+      -0.422746,
+      0.906127,
+      0.004034
+    ],
+    "fovy_deg": 66.649
+  },
+  "dynamics": {
+    "source": "torque-ID fixed kp/frictionloss + V2.2 multi-obj refit (500Hz exc + 5 wrist steps + fast sweep lags)",
+    "arm_kp_scales": [
+      0.23,
+      0.321,
+      0.293,
+      0.217,
+      0.185,
+      0.188
+    ],
+    "arm_kv_nm_s_per_rad": [
+      1.8735,
+      1.8735,
+      1.8735,
+      0.043,
+      0.043,
+      0.043
+    ],
+    "arm_dof_damping_nm_s_per_rad": 0.0554,
+    "arm_frictionloss_nm": [
+      0.568,
+      0.78,
+      2.146,
+      0.148,
+      0.112,
+      0.124
+    ],
+    "arm_armature": [
+      0.01225,
+      0.01225,
+      0.01225,
+      0.00618,
+      0.00618,
+      0.00618
+    ],
+    "arm_dof_solref": [
+      0.004,
+      1.0
+    ],
+    "arm_dof_solimp": [
+      0.95,
+      0.99,
+      0.0005,
+      0.5,
+      2.0
+    ],
+    "cmd_delay_ms": 29.69,
+    "arm_gravcomp": 0.9557,
+    "per_arm": {
+      "left": {
+        "kp_scales": [
+          0.2558,
+          0.3136,
+          0.29,
+          0.21,
+          0.178,
+          0.2067
+        ],
+        "frictionloss_nm": [
+          0.744,
+          0.886,
+          2.026,
+          0.147,
+          0.097,
+          0.126
+        ]
+      },
+      "right": {
+        "kp_scales": [
+          0.2042,
+          0.3293,
+          0.295,
+          0.225,
+          0.192,
+          0.1689
+        ],
+        "frictionloss_nm": [
+          0.391,
+          0.674,
+          2.265,
+          0.149,
+          0.127,
+          0.123
+        ]
+      }
+    },
+    "arm_kv_scale": 1.0,
+    "arm_damping_scale": 1.0,
+    "calib_rms_deg": 0.438,
+    "wrist_step_response_sim": {
+      "right": {
+        "J4": {
+          "step_delay_ms": 64.0,
+          "step_rise_ms": 106.0,
+          "step_overshoot_pct": 0.0,
+          "step_reached_pct": 71.9
+        },
+        "J5": {
+          "step_delay_ms": 54.0,
+          "step_rise_ms": 76.0,
+          "step_overshoot_pct": 0.0,
+          "step_reached_pct": 93.7
+        },
+        "J6": {
+          "step_delay_ms": 46.0,
+          "step_rise_ms": 58.0,
+          "step_overshoot_pct": 0.0,
+          "step_reached_pct": 70.3
+        }
+      },
+      "left": {
+        "J5": {
+          "step_delay_ms": 54.0,
+          "step_rise_ms": 80.0,
+          "step_overshoot_pct": 0.2,
+          "step_reached_pct": 105.7
+        },
+        "J6": {
+          "step_delay_ms": 44.0,
+          "step_rise_ms": 52.0,
+          "step_overshoot_pct": 0.0,
+          "step_reached_pct": 85.0
+        }
+      }
+    },
+    "sweep_lag_sim": {
+      "J2": {
+        "sim_lag_out_ms": 120.0,
+        "real_lag_out_ms": 141.5,
+        "sim_lag_back_ms": 142.0,
+        "real_lag_back_ms": 164.5
+      },
+      "J5": {
+        "sim_lag_out_ms": 104.0,
+        "real_lag_out_ms": 89.4,
+        "sim_lag_back_ms": 110.0,
+        "real_lag_back_ms": 70.1
+      }
+    },
+    "xval_episodes": [
+      {
+        "episode": "233747UTC_45k_yellow_bowl_succ",
+        "mode": "uncalib_v2",
+        "mean_mm": 20.64,
+        "p95_mm": 42.69
+      },
+      {
+        "episode": "232323UTC_42p5k_yellow_cup_succ",
+        "mode": "uncalib_v2",
+        "mean_mm": 17.88,
+        "p95_mm": 48.58
+      },
+      {
+        "episode": "224502UTC_37p5k_white_mouse_part",
+        "mode": "uncalib_v2",
+        "mean_mm": 7.7,
+        "p95_mm": 21.67
+      },
+      {
+        "episode": "233747UTC_45k_yellow_bowl_succ",
+        "mode": "calib_v2.1",
+        "mean_mm": 9.92,
+        "p95_mm": 30.09
+      },
+      {
+        "episode": "232323UTC_42p5k_yellow_cup_succ",
+        "mode": "calib_v2.1",
+        "mean_mm": 13.14,
+        "p95_mm": 33.66
+      },
+      {
+        "episode": "224502UTC_37p5k_white_mouse_part",
+        "mode": "calib_v2.1",
+        "mean_mm": 17.9,
+        "p95_mm": 47.13
+      },
+      {
+        "episode": "233747UTC_45k_yellow_bowl_succ",
+        "mode": "calib_v2.2",
+        "mean_mm": 6.24,
+        "p95_mm": 28.95
+      },
+      {
+        "episode": "232323UTC_42p5k_yellow_cup_succ",
+        "mode": "calib_v2.2",
+        "mean_mm": 13.58,
+        "p95_mm": 32.6
+      },
+      {
+        "episode": "224502UTC_37p5k_white_mouse_part",
+        "mode": "calib_v2.2",
+        "mean_mm": 20.24,
+        "p95_mm": 56.23
+      }
+    ]
+  },
+  "tabletop": {
+    "z_table_m": -0.0033,
+    "touch_pts_world": {
+      "touch1": [
+        0.3154,
+        0.1389,
+        -0.0055
+      ],
+      "touch2": [
+        0.3625,
+        0.0341,
+        -0.001
+      ],
+      "touch3": [
+        0.3167,
+        -0.091,
+        0.04
+      ]
+    },
+    "front_grommet_world_m": [
+      0.4632,
+      0.003,
+      -0.0033
+    ],
+    "back_grommet_world_m": [
+      0.6597,
+      0.0012,
+      -0.0033
+    ],
+    "front_grommet_head_px": [
+      633.1,
+      462.9
+    ],
+    "back_grommet_head_px": [
+      631.3,
+      358.3
+    ],
+    "bowl_620_460_world_m": [
+      0.4684,
+      0.0194,
+      -0.0033
+    ]
+  },
+  "gripper": {
+    "finger_travel_m": [
+      0.0,
+      0.046
+    ],
+    "finger_peak_speed_m_s": {
+      "right": 0.13,
+      "left": 0.165
+    },
+    "note": "one finger's travel; the sim's gripper actuator (kp 1200) is near-instant, the real finger needs about 0.3 s for a full close in free air"
+  },
+  "objects": {
+    "coke_can_mass_kg": 0.39
+  },
+  "verification": {
+    "payload_sag_0p39kg": {
+      "uncalib_v2": {
+        "z_empty_m": 0.14,
+        "z_loaded_0p39kg_m": 0.1364,
+        "extra_sag_cm": 0.36
+      },
+      "calib_v2.1": {
+        "z_empty_m": 0.1198,
+        "z_loaded_0p39kg_m": 0.0884,
+        "extra_sag_cm": 3.14
+      },
+      "calib_v2.2": {
+        "z_empty_m": 0.1104,
+        "z_loaded_0p39kg_m": 0.0817,
+        "extra_sag_cm": 2.87
+      }
+    },
+    "table_push_3cm": {
+      "right": {
+        "push_3cm_n": 5.68,
+        "stiffness_n_per_m": 189.3
+      },
+      "left": {
+        "push_3cm_n": 5.33,
+        "stiffness_n_per_m": 177.7
+      }
+    },
+    "white_mouse_per_joint_rms_mrad": {
+      "uncalib_v2": [
+        16.2,
+        20.2,
+        15.2,
+        16.9,
+        9.2,
+        7.9
+      ],
+      "calib_v2.1": [
+        17.0,
+        28.5,
+        30.5,
+        51.6,
+        46.5,
+        18.4
+      ],
+      "calib_v2.2": [
+        24.6,
+        27.4,
+        34.6,
+        49.3,
+        58.5,
+        17.5
+      ]
+    }
+  }
+}

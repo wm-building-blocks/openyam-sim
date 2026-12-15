@@ -1,0 +1,40 @@
+{
+ "cam_wrist_l": {
+  "fx": 561.6851728161664,
+  "fy": 560.63243493753,
+  "cx": 643.9619769896776,
+  "cy": 395.3978437325938,
+  "pos": [
+   0.00714,
+   0.08823,
+   0.05892
+  ],
+  "quat_xyzw": [
+   0.009069,
+   -0.435484,
+   0.899973,
+   0.017885
+  ],
+  "fovy_deg": 62.0828,
+  "refit_note": "2026-12-01 offview/fingerfit/fit_shared_cam.py rot mode: one mount rotation 4.9 deg + fovy x0.949 for both wrists, arms at the real measured start joints"
+ },
+ "cam_wrist_r": {
+  "fx": 545.5665877447794,
+  "fy": 547.5371688870774,
+  "cx": 641.393376491591,
+  "cy": 363.2045158454435,
+  "pos": [
+   0.00305,
+   0.08331,
+   0.06578
+  ],
+  "quat_xyzw": [
+   0.042423,
+   -0.44785,
+   0.892899,
+   0.019041
+  ],
+  "fovy_deg": 63.2572,
+  "refit_note": "2026-12-01 offview/fingerfit/fit_shared_cam.py rot mode: one mount rotation 4.9 deg + fovy x0.949 for both wrists, arms at the real measured start joints"
+ }
+}
